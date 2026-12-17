@@ -1,0 +1,5 @@
+fastapi==0.168.2
+uvicorn[standard]==0.58.0
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
+httpx2==2.18.1
