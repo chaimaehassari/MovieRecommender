@@ -1,0 +1,39 @@
+# Git
+.git
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and compiled files
+**/__pycache__/
+**/*.py[cod]
+
+# Tests and coverage
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+**/*kubeconfig*
+
+# Data: keep only sample data
+data/*
+!data/sample/
+!data/sample/**
+
+# Documentation and notebooks
+docs/
+**/*.ipynb
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
