@@ -86,14 +86,14 @@ Chaque chantier correspond à une branche `feature/*`, une issue GitHub et une P
 
 | Chantier | Branche | Porteur | Relecteur | Dépendance |
 |---|---|---|---|---|
-| Chargement PostgreSQL | `feature/pg-load` | Ayoub | Chaimae | Aucune |
-| API FastAPI | `feature/api` | Fahd | Ayoub | Aucune |
-| Dockerfile API | `feature/docker-api` | Hiba | Safaa | api |
-| Dockerfile Pipeline | `feature/docker-pipeline` | Ayoub | Chaimae | pg-load |
-| Docker Compose | `feature/compose` | Safaa | Fahd | docker-api, docker-pipeline |
-| Kubernetes PostgreSQL | `feature/k8s-db` | Chaimae | Hiba | Aucune |
-| Kubernetes Application | `feature/k8s-app` | Chaimae | Hiba | k8s-db |
-| Publication GHCR et Runbook | `feature/release-tooling` | Ayoub | Chaimae | docker-api, docker-pipeline |
+| Chargement PostgreSQL | `feature/pg-load` | Chaimae | Hiba | Aucune |
+| API FastAPI | `feature/api` | Safaa | Fahd | Aucune |
+| Dockerfile API | `feature/docker-api` | Ayoub | Chaimae | api |
+| Dockerfile Pipeline | `feature/docker-pipeline` | Hiba | Safaa | pg-load |
+| Docker Compose | `feature/compose` | Hiba | Safaa | docker-api, docker-pipeline |
+| Kubernetes PostgreSQL | `feature/k8s-db` | Fahd | Ayoub | Aucune |
+| Kubernetes Application | `feature/k8s-app` | Fahd | Ayoub | k8s-db |
+| Publication GHCR et Runbook | `feature/release-tooling` | Chaimae | Hiba | docker-api, docker-pipeline |
 
 Toutes les issues sont associées au milestone `v2.0.0`.
 
